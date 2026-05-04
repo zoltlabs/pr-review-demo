@@ -1,0 +1,7 @@
+{
+  "id": "ENG-247",
+  "title": "Add paginated /users endpoint",
+  "description": "We need a list endpoint for the users table to support the new admin dashboard.\n\n## Acceptance Criteria\n- GET /users returns a JSON array of user objects (id, email, created_at)\n- Response includes a total_count field reflecting the unpaginated total\n- Supports limit and offset query params\n- Requires admin authentication\n- Returns 403 for non-admin users\n- Returns within 200ms for up to 10000 users\n",
+  "state": { "name": "In Progress" },
+  "team": { "key": "ENG" }
+}

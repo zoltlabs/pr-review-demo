@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Demo orchestration files — never push to the public demo repo
+.demo-payload/
+scripts/
